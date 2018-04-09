@@ -1,0 +1,1 @@
+建议init改为ctor
